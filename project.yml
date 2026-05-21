@@ -1,0 +1,31 @@
+name: WahooHeadwindController
+options:
+  bundleIdPrefix: com.wahoo
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+targets:
+  WahooHeadwindController:
+    type: application
+    platform: macOS
+    sources:
+      - WahooHeadwindController
+    info:
+      path: WahooHeadwindController/Info.plist
+      properties:
+        LSUIElement: true
+        NSBluetoothAlwaysUsageDescription: "Bluetooth is required to control the Wahoo Headwind fan."
+    entitlements:
+      path: WahooHeadwindController/WahooHeadwindController.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wahoo.WahooHeadwindController
+        PRODUCT_NAME: WahooHeadwindController
+        CODE_SIGN_ENTITLEMENTS: WahooHeadwindController/WahooHeadwindController.entitlements
+        GENERATE_INFOPLIST_FILE: false
+        INFOPLIST_FILE: WahooHeadwindController/Info.plist
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0

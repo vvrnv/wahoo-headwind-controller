@@ -1,0 +1,34 @@
+# Release artifacts (upload to GitHub Releases only)
+dist/
+scripts/
+
+# Xcode / Swift
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods / Carthage (if used later)
+Pods/
+Carthage/Build/
+
+# Env / secrets
+.env
+*.local
